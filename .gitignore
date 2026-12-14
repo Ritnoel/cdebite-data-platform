@@ -1,0 +1,15 @@
+# secrets
+.env
+*service_account*.json
+
+# terraform
+*.tfstate
+*.tfstate.*
+.terraform/
+
+# python
+venv/
+__pycache__/
+
+# airflow
+airflow/logs/
