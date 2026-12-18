@@ -9,8 +9,6 @@ import psycopg2
 from psycopg2 import sql
 
 
-# 1. CONFIGURATION
-
 DB_CONFIG = {
     "host": os.environ["DB_HOST"],
     "port": os.environ.get("DB_PORT", "5432"),
@@ -25,9 +23,6 @@ SOURCE_SCHEMA = "cde_capstone_project"
 
 logging.basicConfig(level=logging.INFO)
 logger = logging.getLogger(__name__)
-
-
-# 2. EXTRACT DATA FROM POSTGRESQL
 
 
 def extract_table_to_dataframe(
@@ -103,8 +98,6 @@ def dataframe_to_parquet(df, local_parquet_path):
     return len(df)
 
 
-# 4. UPLOAD PARQUET TO S3
-
 def upload_to_s3(local_file_path, bucket_name, s3_key):
 
     s3 = boto3.client("s3")
@@ -130,9 +123,6 @@ def extract_and_load_table(table):
     finally:
         if os.path.exists(parquet_path):
             os.remove(parquet_path)
-
-
-# 5. RUN THE PIPELINE
 
 
 if __name__ == "__main__":
