@@ -1,0 +1,11 @@
+version: 2
+
+models:
+  - name: stg_users
+    description: staging users table
+
+    columns:
+      - name: user_id
+        data_tests:
+          - not_null
+          - unique

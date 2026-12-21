@@ -1,0 +1,11 @@
+version: 2
+
+models:
+  - name: stg_app_events
+    description: staging app_events table
+
+    columns:
+      - name: event_id
+        data_tests:
+          - not_null
+          - unique

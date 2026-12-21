@@ -1,0 +1,11 @@
+version: 2
+
+models:
+  - name: stg_driver_gps_pings
+    description: staging driver_gps_pings table
+
+    columns:
+      - name: ping_id
+        data_tests:
+          - not_null
+          - unique

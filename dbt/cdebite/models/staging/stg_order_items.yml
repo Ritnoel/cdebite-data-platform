@@ -1,0 +1,11 @@
+version: 2
+
+models:
+  - name: stg_order_items
+    description: Staging order_items table
+
+    columns:
+      - name: order_item_id
+        data_tests:
+          - unique
+          - not_null

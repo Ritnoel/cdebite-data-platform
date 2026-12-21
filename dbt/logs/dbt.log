@@ -1,0 +1,83 @@
+[0m13:42:29.477821 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x105bf3620>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10de668d0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10de66600>]}
+
+
+============================== 13:42:29.498108 | e360d178-647a-4c87-aaa6-e88a80f3d767 ==============================
+[0m13:42:29.498108 [info ] [MainThread]: Running with dbt=1.12.8
+[0m13:42:29.498473 [debug] [MainThread]: running dbt with arguments {'write_json': 'True', 'version_check': 'True', 'empty': 'None', 'profiles_dir': '/Users/ritmwabewarang/.dbt', 'target_path': 'None', 'log_cache_events': 'False', 'use_colors': 'True', 'warn_error': 'None', 'fail_fast': 'False', 'introspect': 'True', 'log_format': 'default', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'use_experimental_parser': 'False', 'cache_selected_only': 'False', 'invocation_command': 'dbt init cdebite --skip-profile-setup', 'printer_width': '80', 'maximum_seed_size_mib': '1', 'send_anonymous_usage_stats': 'True', 'indirect_selection': 'eager', 'hints_enabled': 'True', 'debug': 'False', 'partial_parse': 'True', 'log_path': 'logs', 'quiet': 'False', 'no_print': 'None', 'static_parser': 'True'}
+[0m13:42:29.556849 [debug] [MainThread]: Starter project path: /Users/ritmwabewarang/Desktop/cdebite-data-platform/dbt/.venv/lib/python3.12/site-packages/dbt/include/starter_project
+[0m13:42:29.562085 [info ] [MainThread]: Your new dbt project "cdebite" was created!
+Initialized new project in /Users/ritmwabewarang/Desktop/cdebite-data-platform/dbt/cdebite/cdebite
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m13:42:29.562467 [debug] [MainThread]: Resource report: {"command_name": "init", "command_success": true, "command_wall_clock_time": 0.14743738, "process_in_blocks": "0", "process_kernel_time": 0.483167, "process_mem_max_rss": "155418624", "process_out_blocks": "0", "process_user_time": 1.732371}
+[0m13:42:29.562763 [debug] [MainThread]: Command `dbt init` succeeded at 13:42:29.562706 after 0.15 seconds
+[0m13:42:29.562980 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10d691400>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10d46c380>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10d96b6e0>]}
+[0m13:42:29.563175 [debug] [MainThread]: Flushing usage events
+[0m13:42:30.026085 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m13:43:08.356853 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10cb9a570>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10d7b2540>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10d7b2240>]}
+
+
+============================== 13:43:08.364278 | 67f29877-8d48-4e72-b35f-b9b9541d8cd4 ==============================
+[0m13:43:08.364278 [info ] [MainThread]: Running with dbt=1.12.8
+[0m13:43:08.366694 [debug] [MainThread]: running dbt with arguments {'hints_enabled': 'True', 'use_experimental_parser': 'False', 'quiet': 'False', 'log_path': 'logs', 'indirect_selection': 'eager', 'debug': 'False', 'fail_fast': 'False', 'cache_selected_only': 'False', 'log_cache_events': 'False', 'warn_error': 'None', 'log_format': 'default', 'static_parser': 'True', 'write_json': 'True', 'empty': 'None', 'version_check': 'True', 'no_print': 'None', 'invocation_command': 'dbt deps', 'partial_parse': 'True', 'maximum_seed_size_mib': '1', 'profiles_dir': '/Users/ritmwabewarang/.dbt', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'introspect': 'True', 'send_anonymous_usage_stats': 'True', 'use_colors': 'True', 'target_path': 'None'}
+[0m13:43:08.369070 [error] [MainThread]: [[31mERROR[0m]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path /Users/ritmwabewarang/Desktop/cdebite-data-platform/dbt/dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m13:43:08.370531 [debug] [MainThread]: Resource report: {"command_name": "deps", "command_success": false, "command_wall_clock_time": 0.09669879, "process_in_blocks": "0", "process_kernel_time": 0.185819, "process_mem_max_rss": "113508352", "process_out_blocks": "0", "process_user_time": 0.741594}
+[0m13:43:08.374271 [debug] [MainThread]: Command `dbt deps` failed at 13:43:08.374046 after 0.10 seconds
+[0m13:43:08.375463 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10cb0b740>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10d7b24b0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10d7b2030>]}
+[0m13:43:08.376278 [debug] [MainThread]: Flushing usage events
+[0m13:43:08.830384 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m14:34:55.939806 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10af69130>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10db02420>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10db02150>]}
+
+
+============================== 14:34:55.943001 | 8ce1e731-c9db-4856-b4fd-b704736ad209 ==============================
+[0m14:34:55.943001 [info ] [MainThread]: Running with dbt=1.12.8
+[0m14:34:55.943327 [debug] [MainThread]: running dbt with arguments {'hints_enabled': 'True', 'version_check': 'True', 'maximum_seed_size_mib': '1', 'use_experimental_parser': 'False', 'cache_selected_only': 'False', 'target_path': 'None', 'partial_parse': 'True', 'profiles_dir': '/Users/ritmwabewarang/.dbt', 'log_path': 'logs', 'introspect': 'True', 'static_parser': 'True', 'use_colors': 'True', 'printer_width': '80', 'indirect_selection': 'eager', 'fail_fast': 'False', 'log_format': 'default', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'invocation_command': 'dbt debug', 'quiet': 'False', 'write_json': 'True', 'warn_error': 'None', 'no_print': 'None', 'send_anonymous_usage_stats': 'True', 'debug': 'False', 'empty': 'None', 'log_cache_events': 'False'}
+[0m14:34:55.956220 [info ] [MainThread]: dbt version: 1.12.8
+[0m14:34:55.956461 [info ] [MainThread]: python version: 3.12.14
+[0m14:34:55.956620 [info ] [MainThread]: python path: /Users/ritmwabewarang/Desktop/cdebite-data-platform/dbt/.venv/bin/python
+[0m14:34:55.956762 [info ] [MainThread]: os info: macOS-26.6.2-arm64-arm-64bit
+[0m14:34:55.956912 [info ] [MainThread]: Using profiles dir at /Users/ritmwabewarang/.dbt
+[0m14:34:55.957040 [info ] [MainThread]: Using profiles.yml file at /Users/ritmwabewarang/.dbt/profiles.yml
+[0m14:34:55.957168 [info ] [MainThread]: Using dbt_project.yml file at /Users/ritmwabewarang/Desktop/cdebite-data-platform/dbt/dbt_project.yml
+[0m14:34:55.957305 [info ] [MainThread]: Configuration:
+[0m14:34:55.957430 [info ] [MainThread]:   profiles.yml file [[31mERROR not found[0m]
+[0m14:34:55.957552 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m14:34:55.957673 [info ] [MainThread]: Required dependencies:
+[0m14:34:55.957851 [debug] [MainThread]: Executing "git --help"
+[0m14:34:55.987296 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Reset current HEAD to the specified state\n   switch     Switch branches\n   tag        Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m14:34:55.987915 [debug] [MainThread]: STDERR: "b''"
+[0m14:34:55.988101 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m14:34:55.988271 [info ] [MainThread]: Connection test skipped since no profile was found
+[0m14:34:55.988502 [info ] [MainThread]: [31m2 checks failed:[0m
+[0m14:34:55.988648 [info ] [MainThread]: dbt looked for a profiles.yml file in /Users/ritmwabewarang/.dbt/profiles.yml, but did
+not find one. For more information on configuring your profile, consult the
+documentation:
+
+https://docs.getdbt.com/docs/configure-your-profile
+
+
+[0m14:34:55.988786 [info ] [MainThread]: Project loading failed for the following reason:
+ project path </Users/ritmwabewarang/Desktop/cdebite-data-platform/dbt/dbt_project.yml> not found
+
+[0m14:34:55.989213 [debug] [MainThread]: Resource report: {"command_name": "debug", "command_success": false, "command_wall_clock_time": 0.100253455, "process_in_blocks": "0", "process_kernel_time": 0.154172, "process_mem_max_rss": "114409472", "process_out_blocks": "0", "process_user_time": 0.700811}
+[0m14:34:55.989507 [debug] [MainThread]: Command `dbt debug` failed at 14:34:55.989449 after 0.10 seconds
+[0m14:34:55.989851 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10af69130>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10d69a900>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10da6a690>]}
+[0m14:34:55.990132 [debug] [MainThread]: Flushing usage events
+[0m14:34:56.436833 [debug] [MainThread]: An error was encountered while trying to flush usage events

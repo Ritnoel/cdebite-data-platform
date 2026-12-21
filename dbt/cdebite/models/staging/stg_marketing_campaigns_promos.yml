@@ -1,0 +1,11 @@
+version: 2
+
+models:
+  - name: stg_marketing_campaigns_promos
+    description: staging marketing_campaigns_promos table
+
+    columns:
+      - name: campaign_promo_id
+        data_tests:
+          - not_null
+          - unique

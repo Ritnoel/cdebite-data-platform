@@ -1,0 +1,94 @@
+sources:
+  - name: cdebite_data
+    database: cdebite
+    description: data from the different sources
+    schema: raw
+    config:
+      enabled: true
+      meta:
+        owner: "@cdebite_engineer"
+      freshness:
+        warn_after:
+          count: 2
+          period: day
+          
+
+    tables:
+      - name: orders
+        description: raw orders from supabase
+        config:
+          enabled: true
+          loaded_at_field: _loaded_at
+
+
+      - name: users
+        description: raw users from supabase
+        config:
+          enabled: true
+          loaded_at_field: _loaded_at
+
+
+      - name: order_items
+        description: raw order_items from supabase
+        config:
+          enabled: true
+          loaded_at_field: _loaded_at
+
+
+      - name: couriers
+        description: raw couriers from supabase
+        config:
+          enabled: true
+          loaded_at_field: _loaded_at
+
+
+      - name: payments
+        description: raw payments from supabase
+        config:
+          enabled: true
+          loaded_at_field: _loaded_at
+
+
+      - name: restaurants
+        description: raw restaurants from supabase
+        config:
+          enabled: true
+          loaded_at_field: _loaded_at
+
+
+      - name: courier_shifts_incentives
+        description: raw courier_shifts_incentives from googlesheets
+        config:
+          enabled: true
+          loaded_at_field: _loaded_at
+
+      - name: marketing_campaigns_promos
+        description: raw marketing_campaigns_promos from googlesheets
+        config:
+          enabled: true
+          loaded_at_field: _loaded_at
+
+      - name: restuarant_commission_contracts
+        description: raw restuarant_commission_contracts from googlesheets
+        config:
+          enabled: true
+          loaded_at_field: _loaded_at
+
+      - name: support_refunds_disputes
+        description: raw support_refunds_disputes from googlesheets
+        config:
+          enabled: true
+          loaded_at_field: _loaded_at
+
+      - name: app_events
+        description: raw app_events from s3
+        config:
+          enabled: true
+          loaded_at_field: ingested_at
+          
+
+      - name: driver_gps_pings
+        description: raw driver_gps_pings from s3
+        config:
+          enabled: true
+          loaded_at_field: received_at

@@ -1,0 +1,11 @@
+version: 2
+
+models:
+  - name: stg_support_refunds_disputes
+    description: staging support_refunds_disputes table
+
+    columns:
+      - name: contract_id
+        data_tests:
+          - not_null
+          - unique

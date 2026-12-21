@@ -1,0 +1,8 @@
+[project]
+name = "cde-data-platform"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+    "dbt-redshift>=1.11.2",
+    "elementary-data[redshift]~=0.22.0",
+]

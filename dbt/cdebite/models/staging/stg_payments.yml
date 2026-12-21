@@ -1,0 +1,11 @@
+version: 2
+
+models:
+  - name: stg_payments
+    description: Staging payments table
+
+    columns:
+      - name: payment_id
+        data_tests:
+          - unique
+          - not_null

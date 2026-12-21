@@ -1,0 +1,11 @@
+version: 2
+
+models:
+  - name: stg_restaurant_commission_contracts
+    description: staging restaurant_commission_contracts table
+
+    columns:
+      - name: ping_id
+        data_tests:
+          - not_null
+          - unique

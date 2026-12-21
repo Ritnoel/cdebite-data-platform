@@ -1,0 +1,11 @@
+version: 2
+
+models:
+  - name: stg_courier_shifts_incentives
+    description: staging courier_shifts_incentives table
+
+    columns:
+      - name: shift_id
+        data_tests:
+          - not_null
+          - unique
