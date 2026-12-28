@@ -41,23 +41,6 @@ jobs:
           username: ${{ secrets.DOCKERHUB_USERNAME }}
           password: ${{ secrets.DOCKERHUB_TOKEN }}
 
-      - name: Check Docker Hub credentials
-        env:
-          DOCKER_USERNAME: ${{ secrets.DOCKERHUB_USERNAME }}
-          DOCKER_TOKEN: ${{ secrets.DOCKERHUB_TOKEN }}
-        run: |
-          if [ -z "$DOCKER_USERNAME" ]; then
-            echo "Docker Hub username is missing"
-            exit 1
-          fi
-
-          if [ -z "$DOCKER_TOKEN" ]; then
-            echo "Docker Hub token is missing"
-            exit 1
-          fi
-
-          echo "Both Docker Hub credentials are available"
-
       - name: Build and push Docker image
         uses: docker/build-push-action@v6
         with:
