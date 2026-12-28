@@ -1,13 +1,12 @@
 
-import os
 import logging
-from datetime import datetime, timezone
+import os
+from datetime import UTC, datetime
 
 import boto3
 import pandas as pd
 import psycopg2
 from psycopg2 import sql
-
 
 DB_CONFIG = {
     "host": os.environ["DB_HOST"],
@@ -86,7 +85,7 @@ def extract_table_to_dataframe(
 
 def dataframe_to_parquet(df, local_parquet_path):
 
-    df["_loaded_at"] = datetime.now(timezone.utc)
+    df["_loaded_at"] = datetime.now(UTC)
 
     df.to_parquet(
         local_parquet_path,

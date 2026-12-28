@@ -1,6 +1,6 @@
 import logging
 import os
-from datetime import datetime, timezone
+from datetime import UTC, datetime
 
 import boto3
 import gspread
@@ -55,7 +55,7 @@ def extract_sheet_to_dataframe(name):
 
 
 def dataframe_to_parquet(df, local_parquet_path):
-    df["_loaded_at"] = datetime.now(timezone.utc)
+    df["_loaded_at"] = datetime.now(UTC)
     df.to_parquet(local_parquet_path, index=False)
     logger.info("Converted %s rows to Parquet", len(df))
     return len(df)

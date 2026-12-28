@@ -24,10 +24,11 @@ The project therefore aims to build a centralised data platform that integrates 
 9. [Infrastructure with Terraform](#infrastructure-with-terraform)
 10. [Observability with Elementary](#observability-with-elementary)
 11. [Documentation and lineage](#documentation-and-lineage)
-12. [Setup](#setup)
-13. [Answering the business questions](#answering-the-business-questions)
-14. [Design decisions](#design-decisions)
-15. [Status and known issues](#status-and-known-issues)
+12. [lineage Graph](#lineage Graph)
+13. [Setup](#setup)
+14. [Answering the business questions](#answering-the-business-questions)
+15. [Design decisions](#design-decisions)
+16. [Status and known issues](#status-and-known-issues)
 
 ---
 
@@ -357,6 +358,10 @@ The documentation includes:
 - Model lineage.
 
 The lineage graph shows how data flows from the raw warehouse sources through staging and downstream transformation models.
+
+---
+
+![Data Lineage Graph](images/lineage_graph.png)
 
 ---
 

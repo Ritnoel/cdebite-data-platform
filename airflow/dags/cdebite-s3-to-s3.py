@@ -1,8 +1,8 @@
+from airflow.providers.standard.operators.python import PythonOperator
 from airflow.sdk import DAG
 from pendulum import DateTime
-from airflow.providers.standard.operators.python import PythonOperator
-from ingestion import source_s3_to_destination_s3
 
+from ingestion import source_s3_to_destination_s3
 
 with DAG(
     dag_id="s3_tables",

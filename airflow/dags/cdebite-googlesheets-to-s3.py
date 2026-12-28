@@ -1,6 +1,7 @@
+from airflow.providers.standard.operators.python import PythonOperator
 from airflow.sdk import DAG
 from pendulum import DateTime
-from airflow.providers.standard.operators.python import PythonOperator
+
 from ingestion import googlesheets_to_s3
 
 SPREADSHEET_NAMES = [
