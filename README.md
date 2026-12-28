@@ -169,7 +169,8 @@ The warehouse uses Amazon Redshift, with dbt managing transformations through se
 |---|---|
 | `raw` | Original ingested datasets loaded from S3. |
 | `analytics_staging` | Cleaned and standardised staging models. |
-| `analytics` | Intermediate and analytical models, including fact and dimension marts. |
+| `analytics_intermediate` | Intermediate and analytical models. |
+| `analytics_mart` | Fact and dimension marts. |
 
 The `raw` schema is treated as the source layer. dbt reads from it rather than modifying the original ingested tables.
 
@@ -655,6 +656,6 @@ This is a data quality consideration to revisit when defining the appropriate re
 
 **Project:** CDEBite Data Platform  
 **Role:** Consulting Data Engineer  
-**Domain:** Data Engineering | Food Delivery Analytics  
+**Domain:** Data Engineering
 **Cloud Provider:** Amazon Web Services (AWS)  
 **Technologies:** Python, SQL, pandas, Amazon S3, Amazon Redshift, dbt, Apache Airflow, Terraform, Docker, GitHub Actions, Elementary
