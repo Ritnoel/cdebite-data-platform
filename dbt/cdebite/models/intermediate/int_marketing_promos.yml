@@ -1,0 +1,11 @@
+version: 2
+
+models:
+  - name: int_marketing_promos
+    description: "Marketing campaigns and promotional offers."
+
+    columns:
+      - name: campaign_promo_id
+        data_tests:
+          - not_null
+          - unique

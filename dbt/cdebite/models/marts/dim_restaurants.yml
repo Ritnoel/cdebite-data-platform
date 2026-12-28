@@ -1,0 +1,25 @@
+
+version: 2
+
+models:
+  - name: dim_restaurants
+    description: "Restaurant dimension containing restaurant details, location and operational information."
+
+    columns:
+      - name: restaurant_id
+        description: "Unique identifier for each restaurant."
+        data_tests:
+          - not_null
+          - unique
+
+      - name: restaurant_name
+        data_tests:
+          - not_null
+
+      - name: city
+        data_tests:
+          - not_null
+
+      - name: cuisine_type
+        data_tests:
+          - not_null

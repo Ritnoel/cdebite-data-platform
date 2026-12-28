@@ -5,7 +5,7 @@ models:
     description: staging restaurant_commission_contracts table
 
     columns:
-      - name: ping_id
+      - name: contract_id
         data_tests:
           - not_null
           - unique

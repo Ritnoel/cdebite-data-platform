@@ -254,8 +254,8 @@ dbt materializations determine how transformed models are stored in Redshift.
 | Layer | Materialization | Reason |
 |---|---|---|
 | Staging | `view` | Light transformations over raw data; avoids storing another physical copy. |
-| Intermediate | `view` (planned) | Reusable transformations that primarily feed downstream models. |
-| Marts | `table` (planned) | Analytical datasets queried repeatedly by reporting and business users. |
+| Intermediate | `view` | Reusable transformations that primarily feed downstream models. |
+| Marts | `table` | Analytical datasets queried repeatedly by reporting and business users. |
 
 Staging models are currently configured as views in the `analytics_staging` schema.
 
@@ -541,15 +541,15 @@ These questions guide the design of intermediate models and final marts.
 - [x] Staging model configuration and source freshness checks.
 - [x] dbt tests and Elementary integration.
 - [x] dbt documentation and lineage generation.
+- [x] Complete intermediate models.
+- [x] Develop analytical fact and dimension marts.
+- [x] Expand data quality tests across all models.
+- [x] Validate model grains, join relationships and aggregations.
+- [x] Integrate dbt execution into Airflow DAGs.
+- [x] Complete end-to-end pipeline orchestration.
 
 ### In progress / next steps
 
-- [ ] Complete intermediate models.
-- [ ] Develop analytical fact and dimension marts.
-- [ ] Expand data quality tests across all models.
-- [ ] Validate model grains, join relationships and aggregations.
-- [ ] Integrate dbt execution into Airflow DAGs.
-- [ ] Complete end-to-end pipeline orchestration.
 - [ ] Configure and validate CI/CD workflows.
 - [ ] Configure secrets manager for sensitive credentials and environment variables.
 - [ ] Derive insights from dataset.

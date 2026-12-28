@@ -1,0 +1,23 @@
+
+version: 2
+
+models:
+  - name: int_driver_gps_pings_by_order
+    description: "Aggregated courier GPS metrics for each order and courier."
+
+    columns:
+      - name: order_id
+        description: "Identifier of the delivery order."
+        data_tests:
+          - not_null
+
+      - name: courier_id
+        description: "Identifier of the courier handling the order."
+        data_tests:
+          - not_null
+
+      - name: total_gps_pings
+        description: "Total number of GPS pings recorded for the order."
+
+      - name: average_speed_kmh
+        description: "Average courier speed in kilometres per hour."

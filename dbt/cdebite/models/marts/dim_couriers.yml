@@ -1,0 +1,25 @@
+
+version: 2
+
+models:
+  - name: dim_couriers
+    description: "Courier dimension containing courier contact, location and vehicle information."
+
+    columns:
+      - name: courier_id
+        description: "Unique identifier for each courier."
+        data_tests:
+          - not_null
+          - unique
+
+      - name: full_name
+        data_tests:
+          - not_null
+
+      - name: city
+        data_tests:
+          - not_null
+
+      - name: vehicle_type
+        data_tests:
+          - not_null

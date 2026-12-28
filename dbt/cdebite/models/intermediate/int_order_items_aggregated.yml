@@ -1,0 +1,11 @@
+version: 2
+
+models:
+  - name: int_order_items_aggregated
+    description: "Aggregated order items, with one row per order."
+
+    columns:
+      - name: order_id
+        data_tests:
+          - not_null
+          - unique

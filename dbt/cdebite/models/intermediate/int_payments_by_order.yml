@@ -1,0 +1,22 @@
+
+version: 2
+
+models:
+  - name: int_payments_by_order
+    description: "Aggregated payment information summarised at order level."
+
+    columns:
+      - name: order_id
+        description: "Identifier of the order associated with the payments."
+        data_tests:
+          - not_null
+          - unique
+
+      - name: total_attempts
+        description: "Total number of payment attempts for the order."
+
+      - name: successful_attempts
+        description: "Number of successful payment attempts."
+
+      - name: total_amount_paid
+        description: "Total amount from successful payment attempts."

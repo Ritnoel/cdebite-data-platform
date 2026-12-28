@@ -11,13 +11,12 @@ WITH source_data AS (
 formatted AS (
 
     SELECT
-        contract_id, 
-        restaurant_id,
-        restaurant_name,
-        commission_pct,
-        onboarding_fee,
-        effective_from,
-        effective_to,
+        ticket_id,
+        order_id,
+        reason,
+        refund_amount,
+        status,
+        created_at,
         _loaded_at
     FROM
         source_data

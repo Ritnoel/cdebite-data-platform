@@ -1,0 +1,24 @@
+
+version: 2
+
+models:
+  - name: fct_orders
+    description: "Order-level fact table containing financial, payment, delivery and support metrics."
+
+    columns:
+      - name: order_id
+        description: "Unique identifier for each order."
+        data_tests:
+          - not_null
+          - unique
+
+      - name: user_id
+        data_tests:
+          - not_null
+
+      - name: restaurant_id
+        data_tests:
+          - not_null
+
+      - name: total_amount
+        description: "Total amount charged for the order."

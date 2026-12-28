@@ -1,0 +1,11 @@
+version: 2
+
+models:
+  - name: int_restaurant_commissions
+    description: "Restaurant commission contract information."
+
+    columns:
+      - name: contract_id
+        data_tests:
+          - not_null
+          - unique
